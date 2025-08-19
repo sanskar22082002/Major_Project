@@ -1,0 +1,13 @@
+PINECONE_API_KEY = ""
+OPENAI_API_KEY = ""
+CLOUD = 'aws'
+REGION = 'us-east-1'
+TOP_K_RETRIEVAL = 7
+INDEX_NAME = "indian-index"
+EMBEDDING_MODEL_NAME = "multilingual-e5-large"
+# EMBEDDING_MODEL_NAME = "text-embedding-ada-002"
+METRIC = "cosine"
+NAMESPACE = "new-delhi"
+FILTER_TOKEN_COUNT = 50
+SPLIT_SIZE = 1000
+WAIT_FOR_INGESTION = 20

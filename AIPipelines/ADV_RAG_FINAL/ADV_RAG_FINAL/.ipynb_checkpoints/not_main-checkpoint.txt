@@ -1,0 +1,43 @@
+import json
+import time
+from handlers.ingestion_handler import execute_ingestion_handler
+from handlers.query_handler import execute_query_handler
+from handlers.deletion_handler import execute_deletion_handler
+
+def main():
+
+    # ------------------------ the ingestion pipeline -----------------------------
+
+    with open("ingest_input.json", "r") as file:
+        json_data = json.load(file)
+
+    vector_upload_count = execute_ingestion_handler(json_data)
+    json_data["vector_upload_count"] = vector_upload_count
+
+    with open("ingest_output.json", "w") as file:
+        json.dump(json_data, file)    
+
+
+    wait = 10
+    while wait != 0:
+        time.sleep(1) 
+        wait -= 1
+        print("*** starting the querying pipeline ***")
+
+    # ------------------------ the querying pipeline ------------------------------
+
+    with open("query_input.json", "r") as file:
+        json_data = json.load(file)
+    
+    response  = execute_query_handler(json_data)
+    json_data['response'] = response['response']
+    json_data['references'] = response['references']
+
+    with open("query_output.json", "w") as file:
+        json.dump(json_data, file)    
+
+
+    # ------------------------- the deletion pipeline -----------------------------
+
+if name == "__main__":
+    main()

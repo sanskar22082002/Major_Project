@@ -1,0 +1,12 @@
+torch
+rich
+PyMuPDF
+numpy
+tqdm
+Pillow
+datasets
+qdrant-client
+stamina
+colpali_engine>=0.3.1
+transformers>=4.45.0
+huggingface_hub[hf_transfer]

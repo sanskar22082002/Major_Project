@@ -1,0 +1,31 @@
+{
+    "doc_id": 12345,
+    "doc_name": "metals and non metals.pdf",
+    "metadata": {},
+    "pages": [
+        {
+            "page_number": 1,
+            "page_char_count": 0,
+            "page_token_count": 0,
+            "page_word_count": 1,
+            "page_sentence_count_raw": 1,
+            "text": ""
+        },
+        {
+            "page_number": 2,
+            "page_char_count": 0,
+            "page_token_count": 0,
+            "page_word_count": 1,
+            "page_sentence_count_raw": 1,
+            "text": ""
+        },
+        {
+            "page_number": 3,
+            "page_char_count": 0,
+            "page_token_count": 0,
+            "page_word_count": 1,
+            "page_sentence_count_raw": 1,
+            "text": ""
+        }
+    ]
+}
